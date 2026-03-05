@@ -1,0 +1,128 @@
+,Voxels,Value,x,y,z,Hemisphere,Region
+0,313,4.53,-52,-46,36,L,"Supramarginal Gyrus, posterior division"
+1,,3.98,-58,-46,32,L,"Supramarginal Gyrus, posterior division"
+2,,3.74,-62,-50,30,L,"Supramarginal Gyrus, posterior division"
+3,,3.6,-66,-36,38,L,"Supramarginal Gyrus, anterior division"
+4,,3.43,-64,-42,34,L,"Supramarginal Gyrus, posterior division"
+5,,3.33,-60,-36,36,L,"Supramarginal Gyrus, anterior division"
+6,305,3.78,62,-48,26,R,Angular Gyrus
+7,,3.74,50,-48,28,R,Angular Gyrus
+8,,3.71,62,-42,30,R,"Supramarginal Gyrus, posterior division"
+9,,3.34,54,-46,24,R,Angular Gyrus
+10,,3.24,54,-36,32,R,"Supramarginal Gyrus, posterior division"
+11,,3.14,66,-34,38,R,"Supramarginal Gyrus, anterior division"
+12,126,-3.45,52,-66,44,R,"Lateral Occipital Cortex, superior division"
+13,,-3.32,44,-70,36,R,"Lateral Occipital Cortex, superior division"
+14,,-2.68,52,-66,34,R,"Lateral Occipital Cortex, superior division"
+15,,-2.5,46,-68,44,R,"Lateral Occipital Cortex, superior division"
+16,124,-3.69,26,-52,64,R,Superior Parietal Lobule
+17,,-3.23,30,-34,54,R,Postcentral Gyrus
+18,,-2.97,26,-38,64,R,Postcentral Gyrus
+19,,-2.94,20,-36,60,R,Postcentral Gyrus
+20,,-2.87,26,-38,58,R,Postcentral Gyrus
+21,,-2.64,32,-42,64,R,Superior Parietal Lobule
+22,121,3.64,-64,-60,-6,L,"Middle Temporal Gyrus, temporooccipital part"
+23,,3.44,-66,-58,2,L,"Middle Temporal Gyrus, temporooccipital part"
+24,,3.43,-58,-68,6,L,"Lateral Occipital Cortex, inferior division"
+25,,2.63,-62,-60,6,L,"Middle Temporal Gyrus, temporooccipital part"
+26,,2.61,-56,-62,-2,L,"Middle Temporal Gyrus, temporooccipital part"
+27,,2.44,-58,-58,-6,L,"Middle Temporal Gyrus, temporooccipital part"
+28,114,-3.12,-48,8,-28,L,Temporal Pole
+29,,-3.08,-46,14,-40,L,Temporal Pole
+30,,-2.81,-38,18,-26,L,Temporal Pole
+31,,-2.69,-46,16,-30,L,Temporal Pole
+32,,-2.64,-50,18,-24,L,Temporal Pole
+33,,-2.37,-42,18,-34,L,Temporal Pole
+34,94,4.8,8,-8,0,R,Right Thalamus
+35,,3.79,6,-2,0,R,Right Thalamus
+36,,3.22,6,-2,6,R,Right Thalamus
+37,,3.14,4,-10,-4,R,Right Thalamus
+38,,3.09,4,-6,12,R,Right Thalamus
+39,,2.1,2,-14,2,R,Right Thalamus
+40,83,3.43,0,-20,34,C,"Cingulate Gyrus, posterior division"
+41,,2.97,-4,-22,42,L,"Cingulate Gyrus, posterior division"
+42,,2.5,6,-28,38,R,"Cingulate Gyrus, posterior division"
+43,,2.33,-4,-16,38,L,"Cingulate Gyrus, posterior division"
+44,77,-3.76,-10,-58,8,L,Precuneous Cortex
+45,,-3.13,-8,-62,12,L,Precuneous Cortex
+46,,-2.88,-8,-46,4,L,"Cingulate Gyrus, posterior division"
+47,76,-3.04,4,-64,28,R,Precuneous Cortex
+48,,-3.04,-2,-62,28,L,Precuneous Cortex
+49,,-2.65,-2,-70,24,L,Precuneous Cortex
+50,,-2.47,-6,-74,22,L,Cuneal Cortex
+51,,-2.37,-8,-68,22,L,Precuneous Cortex
+52,70,3.1,-12,-62,54,L,"Lateral Occipital Cortex, superior division"
+53,,3.09,-6,-68,56,L,Precuneous Cortex
+54,69,3.33,6,42,32,R,Paracingulate Gyrus
+55,,3.11,6,48,32,R,Superior Frontal Gyrus
+56,,2.72,-4,44,34,L,Superior Frontal Gyrus
+57,,2.34,-4,50,30,L,Superior Frontal Gyrus
+58,68,3.03,-24,6,60,L,Superior Frontal Gyrus
+59,,2.6,-22,0,60,L,Superior Frontal Gyrus
+60,,2.53,-30,10,62,L,Middle Frontal Gyrus
+61,59,2.74,-48,-60,8,L,"Middle Temporal Gyrus, temporooccipital part"
+62,,2.63,-54,-64,16,L,"Lateral Occipital Cortex, superior division"
+63,,2.63,-58,-68,20,L,"Lateral Occipital Cortex, superior division"
+64,,2.11,-52,-58,14,L,Angular Gyrus
+65,57,-2.81,46,14,-30,R,Temporal Pole
+66,,-2.79,54,16,-28,R,Temporal Pole
+67,,-2.77,40,20,-36,R,Temporal Pole
+68,,-2.59,44,24,-30,R,Temporal Pole
+69,49,-3.52,-14,-86,-40,L,Left Crus II
+70,,-3.09,-14,-82,-46,L,Left Crus II
+71,,-2.89,-14,-86,-32,L,Left Crus II
+72,45,-3.3,-18,-98,-20,L,Occipital Pole
+73,,-2.73,-14,-92,-20,L,Occipital Pole
+74,,-2.53,-8,-96,-18,L,Occipital Pole
+75,,-2.46,-20,-92,-22,L,Occipital Fusiform Gyrus
+76,43,3.69,-10,-48,56,L,Precuneous Cortex
+77,,3.1,-4,-50,52,L,Precuneous Cortex
+78,,2.23,-6,-46,60,L,Precuneous Cortex
+79,42,-2.98,-28,40,24,L,Frontal Pole
+80,,-2.57,-30,50,22,L,Frontal Pole
+81,42,3.35,-36,-64,-22,L,Left VI
+82,,3.26,-42,-64,-30,L,Left Crus I
+83,,2.86,-40,-68,-26,L,Left Crus I
+84,42,-3.39,-22,-78,-40,L,Left Crus II
+85,,-2.89,-22,-84,-38,L,Left Crus II
+86,,-2.33,-28,-86,-40,L,Left Crus II
+87,41,2.92,-20,-4,-18,L,Left Amygdala
+88,,2.7,-20,0,-24,L,Left Amygdala
+89,,2.7,-24,2,-20,L,"Parahippocampal Gyrus, anterior division"
+90,,2.1,-14,-8,-14,L,Left Amygdala
+91,40,-2.86,44,24,-8,R,Frontal Orbital Cortex
+92,,-2.48,54,28,-6,R,"Inferior Frontal Gyrus, pars triangularis"
+93,40,-4.29,-36,-16,8,L,Insular Cortex
+94,39,4.05,-8,62,10,L,Frontal Pole
+95,,2.0,-6,64,2,L,Frontal Pole
+96,37,3.24,22,18,-2,R,Right Putamen
+97,,3.16,24,10,-6,R,Right Putamen
+98,,2.58,20,16,-10,R,Right Putamen
+99,37,-3.11,6,-18,48,R,Precentral Gyrus
+100,,-2.62,10,-8,50,R,Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+101,37,-3.92,-10,16,8,L,Left Caudate
+102,,-3.78,-16,18,14,L,Left Caudate
+103,36,3.72,54,-26,-6,R,"Middle Temporal Gyrus, posterior division"
+104,36,3.65,60,-16,-12,R,"Middle Temporal Gyrus, posterior division"
+105,36,-4.03,-54,0,-36,L,"Middle Temporal Gyrus, anterior division"
+106,35,3.33,64,-58,8,R,"Middle Temporal Gyrus, temporooccipital part"
+107,35,-3.72,16,-58,-56,R,Right VIIIb
+108,,-2.39,22,-54,-56,R,Right VIIIb
+109,34,-2.94,-6,-86,36,L,Cuneal Cortex
+110,,-2.72,-6,-84,30,L,Cuneal Cortex
+111,,-2.67,-10,-90,34,L,Occipital Pole
+112,34,-3.0,-16,60,-18,L,Frontal Pole
+113,,-2.46,-10,62,-16,L,Frontal Pole
+114,33,-3.36,0,22,-6,C,Subcallosal Cortex
+115,32,-3.51,-32,-74,-42,L,Left Crus II
+116,,-2.67,-30,-68,-40,L,Left Crus II
+117,32,-3.36,16,24,-24,R,Frontal Orbital Cortex
+118,31,-3.19,-58,-48,-20,L,"Inferior Temporal Gyrus, temporooccipital part"
+119,,-2.44,-62,-44,-14,L,"Middle Temporal Gyrus, temporooccipital part"
+120,31,3.55,54,-70,16,R,"Lateral Occipital Cortex, superior division / Lateral Occipital Cortex, inferior division"
+121,,2.3,44,-66,16,R,"Lateral Occipital Cortex, superior division"
+122,,2.27,50,-64,12,R,"Lateral Occipital Cortex, inferior division"
+123,,2.11,56,-64,18,R,"Lateral Occipital Cortex, superior division"
+124,30,3.47,46,-42,-22,R,"Inferior Temporal Gyrus, temporooccipital part"
+125,,2.53,44,-36,-26,R,"Temporal Fusiform Cortex, posterior division"
+126,,2.41,36,-36,-28,R,"Temporal Fusiform Cortex, posterior division"

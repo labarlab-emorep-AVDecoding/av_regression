@@ -1,0 +1,201 @@
+,Voxels,Value,x,y,z,Hemisphere,Region
+0,211,5.8,12,-54,70,R,Superior Parietal Lobule
+1,,3.02,14,-62,68,R,"Lateral Occipital Cortex, superior division"
+2,,2.82,16,-56,74,R,"Lateral Occipital Cortex, superior division"
+3,,2.32,2,-52,56,R,Precuneous Cortex
+4,,2.32,4,-52,62,R,Precuneous Cortex
+5,180,3.91,-24,-8,66,L,Precentral Gyrus
+6,,3.21,-18,-10,64,L,Superior Frontal Gyrus
+7,,3.2,-16,-8,74,L,Superior Frontal Gyrus
+8,,3.08,-16,0,66,L,Superior Frontal Gyrus
+9,,2.83,-22,2,70,L,Superior Frontal Gyrus
+10,,2.78,-20,-2,76,L,Superior Frontal Gyrus
+11,157,3.91,-16,-80,40,L,"Lateral Occipital Cortex, superior division"
+12,,3.75,-12,-86,42,L,"Lateral Occipital Cortex, superior division"
+13,,2.97,-18,-74,36,L,Cuneal Cortex
+14,,2.73,-14,-78,32,L,Cuneal Cortex
+15,,2.19,-8,-84,50,L,"Lateral Occipital Cortex, superior division"
+16,148,4.11,4,-76,-38,R,Right Crus II
+17,,3.82,0,-78,-30,C,Vermis Crus II
+18,,3.7,6,-72,-34,R,Right Crus II
+19,,2.88,14,-74,-44,R,Right VIIb
+20,,2.7,0,-70,-32,C,Vermis VIIb
+21,,2.31,0,-76,-22,C,Vermis VI
+22,148,3.07,-12,-54,76,L,Superior Parietal Lobule
+23,,2.95,-16,-54,70,L,Superior Parietal Lobule
+24,,2.9,-18,-54,60,L,Superior Parietal Lobule
+25,,2.59,-10,-60,70,L,"Lateral Occipital Cortex, superior division"
+26,,2.44,-26,-52,66,L,Superior Parietal Lobule
+27,,2.06,-20,-48,62,L,Superior Parietal Lobule
+28,136,4.86,-12,-22,42,L,Precentral Gyrus
+29,,2.8,-2,-24,46,L,"Cingulate Gyrus, posterior division"
+30,134,3.6,-56,-30,20,L,Parietal Operculum Cortex
+31,,3.52,-60,-42,22,L,"Supramarginal Gyrus, posterior division"
+32,,3.3,-54,-42,24,L,"Supramarginal Gyrus, posterior division"
+33,,3.04,-54,-34,24,L,Parietal Operculum Cortex
+34,,2.84,-60,-40,28,L,"Supramarginal Gyrus, posterior division"
+35,,2.37,-48,-34,26,L,Parietal Operculum Cortex
+36,120,-3.5,40,-12,20,R,Central Opercular Cortex
+37,,-3.25,54,-14,18,R,Central Opercular Cortex
+38,,-3.22,42,-22,22,R,Parietal Operculum Cortex
+39,,-3.19,38,-14,14,R,Insular Cortex
+40,,-2.73,36,-4,18,R,Central Opercular Cortex
+41,,-2.7,48,-18,16,R,Central Opercular Cortex
+42,109,3.24,24,8,50,R,Superior Frontal Gyrus
+43,,2.91,30,10,64,R,Middle Frontal Gyrus
+44,,2.68,24,2,58,R,Superior Frontal Gyrus
+45,,2.52,32,6,56,R,Middle Frontal Gyrus
+46,,2.45,32,2,68,R,Middle Frontal Gyrus
+47,,2.32,26,-2,64,R,Superior Frontal Gyrus
+48,109,-3.9,-8,-80,6,L,Intracalcarine Cortex
+49,,-3.15,-8,-82,0,L,Lingual Gyrus
+50,,-2.21,-8,-88,4,L,Intracalcarine Cortex
+51,108,4.74,0,-60,-46,C,Vermis IX
+52,,3.32,0,-58,-34,C,Vermis IX
+53,,2.81,6,-62,-40,R,Vermis VIIIb
+54,,2.42,-8,-60,-38,L,Left IX
+55,,2.24,-4,-52,-34,L,Vermis IX
+56,108,-3.45,54,32,-6,R,"Inferior Frontal Gyrus, pars triangularis"
+57,,-3.01,54,34,4,R,"Inferior Frontal Gyrus, pars triangularis"
+58,,-2.89,50,26,-2,R,"Inferior Frontal Gyrus, pars triangularis"
+59,,-2.74,56,26,4,R,"Inferior Frontal Gyrus, pars triangularis"
+60,,-2.43,48,26,-8,R,Frontal Orbital Cortex
+61,106,3.89,6,-28,-2,R,Brain-Stem
+62,,3.48,-2,-28,-2,L,Brain-Stem
+63,,3.34,6,-26,-8,R,Right Mesencephalic Reticular Formation
+64,,3.16,-6,-32,-4,L,Brain-Stem
+65,,2.86,-6,-26,-8,L,Brain-Stem
+66,,2.56,12,-24,-10,R,Brain-Stem
+67,105,4.35,16,-54,-50,R,Right VIIIb
+68,,2.93,22,-44,-48,R,Right VIIIb
+69,,2.62,18,-42,-54,R,Right VIIIb
+70,,2.61,28,-46,-46,R,Right VIIIa
+71,,2.41,16,-60,-46,R,Right VIIIb
+72,,2.34,24,-50,-48,R,Right VIIIb
+73,94,3.32,-14,-42,52,L,Postcentral Gyrus
+74,,3.31,-8,-48,58,L,Precuneous Cortex
+75,,2.61,-14,-40,46,L,Precuneous Cortex
+76,,2.46,-12,-46,62,L,Postcentral Gyrus
+77,94,2.99,52,-64,4,R,"Lateral Occipital Cortex, inferior division"
+78,,2.99,42,-68,16,R,"Lateral Occipital Cortex, superior division"
+79,,2.89,48,-70,12,R,"Lateral Occipital Cortex, inferior division"
+80,,2.63,52,-72,2,R,"Lateral Occipital Cortex, inferior division"
+81,,2.61,44,-64,6,R,"Lateral Occipital Cortex, inferior division"
+82,,2.33,54,-74,12,R,"Lateral Occipital Cortex, inferior division"
+83,92,3.23,-12,-92,-10,L,Occipital Pole
+84,,3.02,-18,-88,-12,L,Occipital Fusiform Gyrus
+85,,2.74,-20,-86,-18,L,Occipital Fusiform Gyrus
+86,,2.42,-8,-100,-8,L,Occipital Pole
+87,86,-4.02,-36,-24,16,L,Parietal Operculum Cortex
+88,,-3.3,-32,-30,14,L,Planum Temporale
+89,,-2.61,-46,-14,16,L,Central Opercular Cortex
+90,,-2.44,-36,-26,6,L,Heschl's Gyrus (includes H1 and H2)
+91,,-2.21,-36,-16,20,L,Central Opercular Cortex
+92,85,3.44,20,-74,36,R,Precuneous Cortex
+93,,3.02,20,-80,46,R,"Lateral Occipital Cortex, superior division"
+94,,2.69,26,-78,44,R,"Lateral Occipital Cortex, superior division"
+95,,2.68,16,-82,50,R,"Lateral Occipital Cortex, superior division"
+96,,2.11,30,-84,44,R,"Lateral Occipital Cortex, superior division"
+97,,2.03,22,-74,42,R,"Lateral Occipital Cortex, superior division"
+98,82,4.32,14,-42,54,R,Postcentral Gyrus
+99,,3.45,6,-44,58,R,Precuneous Cortex
+100,,2.44,14,-42,62,R,Postcentral Gyrus
+101,78,-2.71,42,-44,-18,R,Temporal Occipital Fusiform Cortex
+102,,-2.62,30,-54,-22,R,Right VI
+103,,-2.38,34,-50,-20,R,Temporal Occipital Fusiform Cortex
+104,,-2.36,32,-50,-28,R,Right VI
+105,,-2.36,32,-42,-18,R,Temporal Occipital Fusiform Cortex
+106,78,3.16,-46,-78,20,L,"Lateral Occipital Cortex, superior division"
+107,,2.62,-44,-70,22,L,"Lateral Occipital Cortex, superior division"
+108,,2.57,-42,-74,16,L,"Lateral Occipital Cortex, superior division"
+109,,2.51,-42,-80,8,L,"Lateral Occipital Cortex, inferior division"
+110,71,-4.0,10,-4,52,R,Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+111,,-2.76,6,-6,58,R,Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+112,,-2.65,8,2,56,R,Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+113,,-2.47,8,-14,58,R,Precentral Gyrus / Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)
+114,70,-3.17,-30,-22,72,L,Precentral Gyrus
+115,,-2.8,-16,-28,76,L,Precentral Gyrus
+116,,-2.69,-18,-28,68,L,Precentral Gyrus
+117,68,-3.93,-46,32,26,L,Middle Frontal Gyrus
+118,,-2.63,-52,34,26,L,Middle Frontal Gyrus
+119,,-2.49,-52,26,26,L,Middle Frontal Gyrus
+120,,-2.44,-52,26,32,L,Middle Frontal Gyrus
+121,,-2.38,-48,36,30,L,Middle Frontal Gyrus
+122,64,3.41,14,-94,-2,R,Occipital Pole
+123,,2.77,14,-84,-8,R,Lingual Gyrus
+124,,2.54,10,-88,-4,R,Lingual Gyrus
+125,63,3.37,-20,-44,-52,L,Left VIIIb
+126,,3.21,-10,-50,-50,L,Left IX
+127,,2.8,-10,-50,-58,L,Left VIIIb
+128,59,-2.85,16,-30,78,R,Postcentral Gyrus
+129,,-2.7,20,-38,72,R,Postcentral Gyrus
+130,,-2.3,20,-26,76,R,Precentral Gyrus
+131,54,-3.75,64,-4,4,R,Planum Polare
+132,,-3.01,56,-6,4,R,Central Opercular Cortex
+133,54,-3.65,8,-40,68,R,Postcentral Gyrus
+134,,-2.9,6,-28,74,R,Precentral Gyrus
+135,,-2.48,4,-24,78,R,Precentral Gyrus
+136,,-2.45,2,-18,76,R,Precentral Gyrus
+137,,-2.15,4,-32,70,R,Precentral Gyrus
+138,54,3.51,8,-64,60,R,Precuneous Cortex
+139,,3.26,8,-56,54,R,Precuneous Cortex
+140,,2.22,14,-52,56,R,Precuneous Cortex
+141,49,-4.06,-46,-22,52,L,Postcentral Gyrus
+142,48,-2.86,46,36,20,R,Frontal Pole
+143,,-2.7,50,40,16,R,Frontal Pole
+144,,-2.39,46,36,8,R,Frontal Pole
+145,45,-3.23,32,-20,68,R,Precentral Gyrus
+146,,-3.17,30,-14,66,R,Precentral Gyrus
+147,,-2.81,34,-10,60,R,Precentral Gyrus
+148,44,-3.54,6,-30,28,R,"Cingulate Gyrus, posterior division"
+149,,-2.93,-4,-36,26,L,"Cingulate Gyrus, posterior division"
+150,,-2.5,-2,-26,28,L,"Cingulate Gyrus, posterior division"
+151,,-2.12,4,-36,28,R,"Cingulate Gyrus, posterior division"
+152,44,-2.89,-8,-78,-10,L,Lingual Gyrus
+153,,-2.65,-14,-78,-12,L,Lingual Gyrus
+154,43,-3.49,40,-30,52,R,Postcentral Gyrus
+155,,-2.77,48,-28,50,R,Postcentral Gyrus
+156,,-2.42,44,-26,44,R,Postcentral Gyrus
+157,42,-3.24,26,34,-16,R,Frontal Pole
+158,42,-3.14,-30,48,38,L,Frontal Pole
+159,,-2.48,-36,46,34,L,Frontal Pole
+160,,-2.38,-36,40,42,L,Frontal Pole
+161,,-2.22,-42,38,38,L,Frontal Pole
+162,40,-3.01,56,-18,42,R,Postcentral Gyrus
+163,39,-2.9,32,-40,68,R,Superior Parietal Lobule
+164,,-2.74,32,-34,70,R,Postcentral Gyrus
+165,,-2.71,30,-30,74,R,Postcentral Gyrus
+166,37,3.39,-52,-6,44,L,Precentral Gyrus
+167,,2.84,-56,-2,48,L,Precentral Gyrus
+168,,2.84,-50,-6,56,L,Precentral Gyrus
+169,37,-3.15,-8,-68,44,L,Precuneous Cortex
+170,,-2.67,-6,-78,46,L,Precuneous Cortex
+171,36,4.39,-6,-10,6,L,Left Thalamus
+172,,2.45,-12,-12,8,L,Left Thalamus
+173,35,3.12,-42,-4,52,L,Precentral Gyrus
+174,,3.01,-36,-6,50,L,Precentral Gyrus
+175,35,-3.53,-18,-54,-56,L,Left VIIIb
+176,,-2.75,-26,-60,-52,L,Left VIIIa
+177,34,-3.43,-24,-32,62,L,Postcentral Gyrus
+178,,-2.39,-30,-30,58,L,Postcentral Gyrus
+179,33,4.09,16,-26,42,R,Precentral Gyrus
+180,,2.61,12,-22,44,R,"Precentral Gyrus / Cingulate Gyrus, posterior division"
+181,33,3.17,6,-12,6,R,Right Thalamus
+182,,2.93,2,-18,2,R,Right Thalamus
+183,33,-2.78,42,-66,-48,R,Right Crus II
+184,,-2.7,42,-60,-52,R,Right VIIb
+185,,-2.36,40,-62,-44,R,Right Crus II
+186,33,-2.69,-36,-62,-44,L,Left Crus II
+187,,-2.65,-34,-58,-40,L,Left Crus I
+188,,-2.5,-42,-58,-44,L,Left Crus II
+189,32,-3.98,-38,4,4,L,Insular Cortex
+190,,-2.12,-36,8,8,L,Central Opercular Cortex
+191,32,-3.72,-44,30,-14,L,Frontal Orbital Cortex
+192,,-2.55,-38,28,-14,L,Frontal Orbital Cortex
+193,31,3.01,-6,-74,-44,L,Left VIIb
+194,30,3.3,-10,-20,10,L,Left Thalamus
+195,,2.46,-12,-26,16,L,Left Thalamus
+196,30,2.77,50,-2,54,R,Precentral Gyrus
+197,,2.65,50,-10,52,R,Precentral Gyrus
+198,30,-3.14,36,-52,-42,R,Right Crus II
+199,,-2.99,42,-56,-40,R,Right Crus I
